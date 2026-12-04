@@ -1048,6 +1048,7 @@ Inspired by [Awesome Python](https://github.com/vinta/awesome-python).
 - [roads to rome](http://roadstorome.moovellab.com/) - roads to ROME
 - [SCOTT REINHARD MAPS](https://scottreinhardmaps.com/)
 - [snazzymaps](https://snazzymaps.com/) - A google map style gallery
+- [Soho Houses Map](https://sohomap.cc) - Interactive MapLibre GL JS world map of all 58 Soho House locations (open and upcoming) with nearby bookable hotels and an open CC BY 4.0 GeoJSON/CSV dataset.
 - [thematicmapping](http://blog.thematicmapping.org/)
 
 ## Other
